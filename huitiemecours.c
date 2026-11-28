@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-
+/*je fais if(!scanf.....) au cas ou ca foire bonne habitude qui sera utile meme pour les allocation memoire plus tard en vrai sinon ouai les return printf c est comme ecrire printf puis return a la ligne suivant on pourrait tout pousser encore mais voila j espere ca reste visuel*/
 
 int ex10(){
 
@@ -85,7 +85,7 @@ int ex07(){
 int main(){
 	
 	printf("ex 07\nentrer une note entre 0 et 20 compris\n");
-	ex07();
+	ex07();//appel de la fonction...
 	
 	printf("\nex08\nclassification de dbm\n");
 	ex08();
