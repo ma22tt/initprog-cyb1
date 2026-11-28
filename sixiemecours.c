@@ -21,7 +21,6 @@ int main(){
 	printf("PIERRE PAPIER CISEAUX ?\n");
 	scanf("%s" , str);
 	n = rand() % 3 +1;// + 1 pour avoir 1, 2 ,3  et pas 0,1,2
-
 	while (str[i])
 	{
 		str[i] = toupper(str[i]);// au cas ou on ecrit 
