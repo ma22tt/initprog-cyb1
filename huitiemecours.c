@@ -8,10 +8,10 @@ int ex10(){
 
 	printf("entrer une duree en minute : ");
 	if(!scanf("%d", &dure))
-		return(printf("bad value\n"), 0);
+		return(printf("bad value\n"), 1);
 	
 	if(dure <= 0)
-		return(printf("la dure doit etre positive\n"),0);
+		return(printf("la dure doit etre positive\n"),1);
 	else
 	{
 		if(dure <= 10)
@@ -20,7 +20,7 @@ int ex10(){
 			printf("0.08$/min\n");
 		else
 			printf("0.05$/min\n");
-		return 1;
+		return 0;
 	}
 	
 }
@@ -34,16 +34,16 @@ int ex09(){
 
 	printf("enter badge number : ");
 	if(!scanf("%d", &badge))
-		return(printf("bad badge value\n"), 0);
+		return(printf("bad badge value\n"), 1);
 
 	printf("enter pin number : ");
 	if(!scanf("%d", &pin))
-		return(printf("bad pin value\n"), 0);
+		return(printf("bad pin value\n"), 1);
 
 	if(badge == badgeValide && pin == pinCorrect)
-		return(printf("acces autorise\n"), 1);
+		return(printf("acces autorise\n"), 0);
 	else
-		return(printf("acces failed\n"), 0);
+		return(printf("acces failed\n"), 1);
 }
 
 int ex08(){
@@ -52,7 +52,7 @@ int ex08(){
 
 	printf("enter dbm\n");
 	if(!scanf("%f", &dbm))
-		return(printf("enter valid dbm\n"), 0);
+		return(printf("enter valid dbm\n"), 1);
 	if (dbm  >= -50)
 		printf("Excellent\n");
 	else if (dbm >= -70)
@@ -62,7 +62,7 @@ int ex08(){
 	else
 		printf("Critique zebi");
 	
-	return (1);
+	return (0);
 	
 }
 
@@ -72,13 +72,13 @@ int ex07(){
 
 	printf("enter note : ");
 	if(!scanf("%f", &note))
-		return(printf("enter valid number\n"), 0);
+		return(printf("enter valid number\n"), 1);
 
 	if(note > 0.0 && note <= 20.0)
 		printf("valid\n");
 	else
 		printf("err\n");
-	return 1;
+	return 0;
 
 }
 
