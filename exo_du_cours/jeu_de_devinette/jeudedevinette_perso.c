@@ -12,7 +12,7 @@ int fix(){
 	i = 0;
 	cmpt = 1;
 	secret = 56;
-
+	//secret = rand() % 100 + 1;
 	printf("\t secret est = %d\n", secret);
 	
 	while(1)
@@ -20,25 +20,19 @@ int fix(){
 		printf("entrer le nombre devinette\n");
 
 		if(!scanf("%d", &i))
-		{	
-			printf(("scanf failed\n"));
-			return 1;
-		}
-
-		if( i < 1 || i > 100 )
-		{
-			printf("valeur non valide\n");
-			return 1;
-		}
+			return(printf(("scanf failed\n")), 1);
 		
+		if( i < 1 || i > 100 )
+			return(printf("valeur non valide\n"), 1);
+
 		if( i < secret)
 			printf("\n %d plus petit que secret\n", i);
-		else if( i > secret)
-			printf("\n %d plus grand que secert\n", i);
-		else
-			return(printf("%d = %d BRAVO\n", secret, i), 0);	
+			else if( i > secret)
+				printf("\n %d plus grand que secert\n", i);
+				else
+					return(printf("%d = %d BRAVO\n", secret, i), 0);	
+		
 		printf("\t %d essaie \n",cmpt++);
-	
 	}
 
 }
@@ -65,6 +59,8 @@ int randomsecret(){
 	}
 	if(secret == i)
 		printf("barvo %d = %d\n", secret, i);
+	else
+		return (1);
 	return(0);
 }
 
@@ -83,12 +79,14 @@ int main(){
 			printf("scanf failed\n");
 			break;
 		}
+
 		if (choix == 1)
 		{	
 			if(randomsecret() == 0)
 				printf("\t (retour succes)\n");
 			break;
 		}
+
 		else if (choix == 2)
 		{
 			if(fix() == 1)
@@ -104,5 +102,5 @@ int main(){
 			break;
 		}
 	}
-return (0);
+	return (0);
 }
